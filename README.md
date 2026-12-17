@@ -4,7 +4,7 @@ Data Structures laboratory programs written in C.
 
 Maintained by Suman U Pingat (`sumanpingat76`).
 
-Reference programs and sample outputs adapted from [Piyush Kumar's DS Programs repository](https://github.com/piyushkumarcs25/Ds-Program-).
+Shared reference programs and sample outputs for laboratory practice.
 
 Each source file is a standalone program. Compile and run one at a time.
 
