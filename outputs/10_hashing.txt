@@ -1,0 +1,14 @@
+Sample input:
+5
+3
+10 15 21
+
+Program output:
+Enter size of hash table: Enter number of employee records: Enter employee keys:
+
+Address	Key
+00	10
+01	15
+02	21
+03	Empty
+04	Empty

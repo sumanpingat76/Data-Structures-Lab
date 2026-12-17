@@ -1,0 +1,5 @@
+Sample input:
+A+B*C
+
+Program output:
+Enter infix expression: Postfix expression: ABC*+

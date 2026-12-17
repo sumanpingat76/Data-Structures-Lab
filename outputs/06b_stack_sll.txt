@@ -1,0 +1,50 @@
+Sample input:
+1
+10
+1
+20
+3
+2
+3
+4
+
+Program output:
+
+1. PUSH
+2. POP
+3. DISPLAY
+4. EXIT
+Enter your choice: Enter value: Element inserted
+
+1. PUSH
+2. POP
+3. DISPLAY
+4. EXIT
+Enter your choice: Enter value: Element inserted
+
+1. PUSH
+2. POP
+3. DISPLAY
+4. EXIT
+Enter your choice: Stack elements:
+20
+10
+
+1. PUSH
+2. POP
+3. DISPLAY
+4. EXIT
+Enter your choice: Deleted element: 20
+
+1. PUSH
+2. POP
+3. DISPLAY
+4. EXIT
+Enter your choice: Stack elements:
+10
+
+1. PUSH
+2. POP
+3. DISPLAY
+4. EXIT
+Enter your choice:

@@ -1,0 +1,63 @@
+Sample input:
+3
+30 10 20
+1
+4
+2
+4
+3
+2
+40 50
+4
+5
+
+Program output:
+Enter number of nodes in List 1: Enter elements: 
+1. Sort
+2. Reverse
+3. Concatenate
+4. Display
+5. Exit
+Enter choice: List sorted successfully
+
+1. Sort
+2. Reverse
+3. Concatenate
+4. Display
+5. Exit
+Enter choice: List: 10 -> 20 -> 30 -> NULL
+
+1. Sort
+2. Reverse
+3. Concatenate
+4. Display
+5. Exit
+Enter choice: List reversed successfully
+
+1. Sort
+2. Reverse
+3. Concatenate
+4. Display
+5. Exit
+Enter choice: List: 30 -> 20 -> 10 -> NULL
+
+1. Sort
+2. Reverse
+3. Concatenate
+4. Display
+5. Exit
+Enter choice: Enter number of nodes in List 2: Enter elements: Lists concatenated successfully
+
+1. Sort
+2. Reverse
+3. Concatenate
+4. Display
+5. Exit
+Enter choice: List: 30 -> 20 -> 10 -> 40 -> 50 -> NULL
+
+1. Sort
+2. Reverse
+3. Concatenate
+4. Display
+5. Exit
+Enter choice:

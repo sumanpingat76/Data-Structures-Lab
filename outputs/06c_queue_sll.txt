@@ -1,0 +1,49 @@
+Sample input:
+1
+10
+1
+20
+3
+2
+3
+4
+
+Program output:
+
+1. ENQUEUE
+2. DEQUEUE
+3. DISPLAY
+4. EXIT
+Enter your choice: Enter value: Element inserted
+
+1. ENQUEUE
+2. DEQUEUE
+3. DISPLAY
+4. EXIT
+Enter your choice: Enter value: Element inserted
+
+1. ENQUEUE
+2. DEQUEUE
+3. DISPLAY
+4. EXIT
+Enter your choice: Queue elements:
+10 -> 20 -> NULL
+
+1. ENQUEUE
+2. DEQUEUE
+3. DISPLAY
+4. EXIT
+Enter your choice: Deleted element: 10
+
+1. ENQUEUE
+2. DEQUEUE
+3. DISPLAY
+4. EXIT
+Enter your choice: Queue elements:
+20 -> NULL
+
+1. ENQUEUE
+2. DEQUEUE
+3. DISPLAY
+4. EXIT
+Enter your choice:

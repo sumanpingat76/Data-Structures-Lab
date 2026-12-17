@@ -1,0 +1,22 @@
+Sample input:
+4
+10 20 30 40
+1
+2
+30
+3
+4
+5
+
+Program output:
+Enter number of nodes: Enter elements: 
+1.First 2.Specified 3.End 4.Display 5.Exit
+
+1.First 2.Specified 3.End 4.Display 5.Exit
+
+1.First 2.Specified 3.End 4.Display 5.Exit
+
+1.First 2.Specified 3.End 4.Display 5.Exit
+20 -> NULL
+
+1.First 2.Specified 3.End 4.Display 5.Exit
